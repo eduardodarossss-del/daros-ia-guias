@@ -1,0 +1,76 @@
+/* Visual da casa @daros_ia: base preta, laranja só como destaque. */
+@font-face{font-family:Montserrat;src:url(fontes/montserrat-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Montserrat;src:url(fontes/montserrat-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Montserrat;src:url(fontes/montserrat-bold.woff2) format("woff2");font-weight:700 800;font-display:swap}
+
+:root{--bg:#0A0A0A;--card:#151515;--linha:#262626;--txt:#F4F4F4;--sub:#A9A9A9;--lar:#FF6B2C}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.65 Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+main{max-width:680px;margin:0 auto;padding:20px 20px 64px}
+
+.topo{display:flex;align-items:center;justify-content:space-between;padding:6px 0 18px;border-bottom:1px solid var(--linha)}
+.logo{font-weight:800;letter-spacing:.06em;text-decoration:none;font-size:15px}
+.logo b{color:var(--lar)}
+.topo .seguir-mini{font-size:13px;font-weight:600;color:var(--sub);text-decoration:none}
+
+.selo{display:inline-block;margin-top:26px;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--sub);text-transform:uppercase}
+.selo b{color:var(--lar)}
+h1{font-size:32px;line-height:1.15;margin:8px 0 12px;font-weight:800;letter-spacing:-.01em}
+.resumo{color:#D6D6D6;margin:0 0 22px}
+
+.capa{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--linha);margin:6px 0 16px}
+
+.dentro{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:16px 18px;margin:0 0 22px}
+.dentro h2{margin:0 0 8px;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--sub);border:0;padding:0}
+.dentro ul{margin:0;padding:0;list-style:none}
+.dentro li{position:relative;padding-left:22px;margin:6px 0}
+.dentro li:before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--lar)}
+
+.acoes{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border-radius:12px;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;border:2px solid var(--lar);background:transparent;color:var(--txt);font-family:inherit}
+.btn.cheio{background:var(--lar);color:#0A0A0A}
+.btn:active{transform:scale(.98)}
+.dica{font-size:13px;color:var(--sub);margin:6px 0 22px}
+
+article h2{font-size:22px;line-height:1.25;margin:38px 0 10px;padding-left:12px;border-left:3px solid var(--lar);font-weight:800}
+article h3{font-size:17px;margin:24px 0 4px;font-weight:700}
+article h3 .num{color:var(--lar);margin-right:8px}
+article p{margin:10px 0;color:#DEDEDE}
+article ul,article ol{padding-left:22px;margin:10px 0;color:#DEDEDE}
+article li{margin:6px 0}
+article li::marker{color:var(--lar);font-weight:700}
+article strong{color:var(--txt)}
+.nota{border-left:3px solid var(--linha);padding:4px 0 4px 14px;color:var(--sub);font-size:15px}
+
+.pedido{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:14px 16px 12px;margin:16px 0}
+.pedido .rot{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--lar);margin:0 0 6px}
+.pedido .txt{margin:0 0 10px;color:var(--txt);white-space:pre-wrap}
+.copiar{font:600 14px Montserrat,system-ui,sans-serif;color:var(--txt);background:#222;border:1px solid #333;border-radius:9px;padding:8px 14px;cursor:pointer}
+.copiar.ok{border-color:var(--lar);color:var(--lar)}
+
+.tabela{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 10px;border-bottom:1px solid var(--linha);vertical-align:top}
+th{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--sub)}
+
+.fim{margin-top:44px;background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:22px 20px;text-align:center}
+.fim p{margin:0 0 14px;color:var(--txt);font-weight:600}
+.fim .btn{width:100%}
+.outros{display:block;text-align:center;margin-top:14px;color:var(--sub);font-size:14px}
+footer{margin-top:34px;color:#6E6E6E;font-size:12px;text-align:center}
+
+/* Página inicial */
+.lista{display:grid;gap:14px;margin:22px 0 0}
+.item{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:12px;text-decoration:none}
+.item{flex-direction:column;align-items:stretch}
+.item img{width:100%;height:auto;border-radius:8px;border:1px solid var(--linha)}
+.item .t{font-weight:700;font-size:17px;line-height:1.25}
+.item .r{color:var(--sub);font-size:14px;line-height:1.45;margin-top:4px}
+.item .k{color:var(--lar);font-size:12px;font-weight:700;letter-spacing:.1em;margin-top:6px}
+
+@media print{
+  body{background:#fff;color:#000}.acoes,.dica,.fim,.topo .seguir-mini,.copiar,.outros{display:none}
+  article p,article li,.pedido .txt{color:#000}.pedido,.dentro{background:#f4f4f4;border-color:#ddd}
+}
